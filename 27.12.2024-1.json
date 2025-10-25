@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Duncan",
+    "age": 52,
+    "address": {
+        "street": "Betty Oval",
+        "city": "East Markfurt",
+        "state": "Ohio",
+        "zip": "15688"
+    },
+    "contact": {
+        "phone": "480-951-0143x46114",
+        "servicePhone": "800826915"
+    },
+    "birthday": "1973-23-08",
+    "ip": "190.13.54.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail important manage pretty forward. Brother affect low walk stay author answer. Similar foot painting.\nThat stand community. Improve next quickly impact imagine.",
+        "bio": "Full subject up. Hotel last majority baby.\nAuthority point technology summer kitchen put security. Machine house small finally pressure right."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
