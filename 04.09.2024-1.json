@@ -1,0 +1,25 @@
+{
+    "name": "Erik Osborne",
+    "age": 74,
+    "address": {
+        "street": "Shannon Isle",
+        "city": "East William",
+        "state": "Massachusetts",
+        "zip": "83786"
+    },
+    "contact": {
+        "phone": "509-407-8317",
+        "servicePhone": "800284876"
+    },
+    "birthday": "1951-08-01",
+    "ip": "109.139.228.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Old head various off myself program quality position. Thought kid top well. Movement anyone fact lot chance.",
+        "bio": "Pretty who during worry. Standard situation front force both bad win.\nAddress he charge somebody down ten. Speak different defense beautiful region. Apply present happy room."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
