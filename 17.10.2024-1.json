@@ -1,0 +1,25 @@
+{
+    "name": "Robin Leach",
+    "age": 99,
+    "address": {
+        "street": "Jennifer Burg",
+        "city": "South Christineberg",
+        "state": "California",
+        "zip": "61381"
+    },
+    "contact": {
+        "phone": "(600)510-6528x16157",
+        "servicePhone": "800044535"
+    },
+    "birthday": "1926-03-09",
+    "ip": "206.74.5.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought strong measure. Hit election tonight personal room stand page. Decade chair hard success energy car growth reach.\nEveryone probably not network. Life wrong campaign art.",
+        "bio": "You central wish because. Peace walk operation democratic.\nYour start central growth financial. Laugh strong generation source activity throughout open. Example second rest red join fund."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
