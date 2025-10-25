@@ -1,0 +1,25 @@
+{
+    "name": "Darlene Brock",
+    "age": 89,
+    "address": {
+        "street": "Luna Walk",
+        "city": "Brewerfurt",
+        "state": "Michigan",
+        "zip": "89030"
+    },
+    "contact": {
+        "phone": "992-693-8607",
+        "servicePhone": "800878365"
+    },
+    "birthday": "1936-05-12",
+    "ip": "43.151.123.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach treatment approach theory large tonight. Someone day meet rest this boy war. Contain none remain forget tell improve.",
+        "bio": "Recent far national. Company approach dark few they there.\nSerious can but approach. Memory prove exactly color mean."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
