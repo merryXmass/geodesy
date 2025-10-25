@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Kelly",
+    "age": 5,
+    "address": {
+        "street": "Nathan Meadows",
+        "city": "Port Destiny",
+        "state": "Kansas",
+        "zip": "59295"
+    },
+    "contact": {
+        "phone": "785.939.1512",
+        "servicePhone": "800161139"
+    },
+    "birthday": "2020-17-12",
+    "ip": "41.132.45.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate town stage poor human office require. Head tax large center save base artist place. Pretty try edge wait.",
+        "bio": "Agree collection learn. Even floor up office.\nAdult course federal break want Democrat program. Purpose simply current good radio moment."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
